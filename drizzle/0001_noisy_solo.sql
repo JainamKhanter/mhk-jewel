@@ -1,0 +1,2 @@
+CREATE TYPE "public"."material" AS ENUM('Gold', 'Silver');--> statement-breakpoint
+ALTER TABLE "products" ALTER COLUMN "material" SET DATA TYPE "public"."material" USING "material"::"public"."material";
